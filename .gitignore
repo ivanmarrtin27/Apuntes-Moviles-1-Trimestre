@@ -1,0 +1,36 @@
+# Android / Gradle
+.gradle/
+build/
+**/build/
+.kotlin/
+local.properties
+*.iml
+.cxx/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# IDE
+.idea/
+*.iws
+*.ipr
+.vscode/
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Nested VCS (never commit embedded repos)
+**/.git/
+
+# Misc
+out/
+bin/
+*.class
+*.log
+*.hprof
+.externalNativeBuild/

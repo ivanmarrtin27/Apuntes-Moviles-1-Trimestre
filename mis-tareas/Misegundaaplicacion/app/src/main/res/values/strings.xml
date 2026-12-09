@@ -1,0 +1,5 @@
+<resources>
+    <string name="nombre_app">Mi segunda aplicacion</string>
+    <string name="feliz_cumpleaños">Feliz Cumpleaños</string>
+    <string name="texto_firma" translatable="false">Ignacio Fdz</string>
+</resources>
